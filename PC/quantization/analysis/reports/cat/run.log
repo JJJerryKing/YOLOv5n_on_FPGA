@@ -1,0 +1,5 @@
+["C:\\Users\\hjx91\\miniconda3\\envs\\cocotb-env\\python.exe", "-B", "D:\\Users\\hjx91\\Project\\FPGA\\AX7020\\YOLOv5n\\PC\\quant\\analysis\\profile_ranges.py", "--weights", "D:\\Users\\hjx91\\Project\\FPGA\\AX7020\\YOLOv5n\\PC\\quant\\yolov5n.pt", "--images", "D:\\Users\\hjx91\\Project\\FPGA\\AX7020\\YOLOv5n\\PC\\quant\\datasets\\test10\\images\\sample07.jpg", "--max-images", "1", "--out-dir", "D:\\Users\\hjx91\\Project\\FPGA\\AX7020\\YOLOv5n\\PC\\quant\\analysis\\range_stats\\test10\\sample07", "--device", "cpu", "--sample-size", "32768", "--samples-per-image", "4096", "--seed", "0", "--fracs", "0", "1", "2", "3", "4", "5", "6", "7"]
+Fusing layers... 
+YOLOv5n summary: 213 layers, 1867405 parameters, 0 gradients, 4.5 GFLOPs
+[1/1] D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quant\datasets\test10\images\sample07.jpg
+Reports: D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quant\analysis\range_stats\test10\sample07

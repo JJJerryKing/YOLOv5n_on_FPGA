@@ -1,0 +1,11 @@
+﻿identifier,image,report_directory,status,seconds,error
+bus,D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quantization\datasets\evaluation\images\bus.jpg,bus,complete,13.861,
+football,D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quantization\datasets\evaluation\images\football.jpg,football,complete,13.235,
+bicycle,D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quantization\datasets\evaluation\images\bicycle.jpg,bicycle,complete,13.281,
+airport,D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quantization\datasets\evaluation\images\airport.jpg,airport,complete,13.062,
+kitchen,D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quantization\datasets\evaluation\images\kitchen.jpg,kitchen,complete,13.752,
+dining,D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quantization\datasets\evaluation\images\dining.jpg,dining,complete,13.112,
+cat,D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quantization\datasets\evaluation\images\cat.jpg,cat,complete,14.59,
+elephants,D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quantization\datasets\evaluation\images\elephants.jpg,elephants,complete,14.043,
+interior,D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quantization\datasets\evaluation\images\interior.jpg,interior,complete,14.113,
+snowboarding,D:\Users\hjx91\Project\FPGA\AX7020\YOLOv5n\PC\quantization\datasets\evaluation\images\snowboarding.jpg,snowboarding,complete,13.94,

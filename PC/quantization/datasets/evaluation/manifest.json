@@ -1,0 +1,222 @@
+{
+  "name": "evaluation",
+  "purpose": "固定功能测试及量化范围分析，不作为独立检测精度评测集",
+  "image_count": 10,
+  "created_date": "2026-12-10",
+  "preprocessing": "保留原始 JPEG；分析脚本执行 640x640 letterbox 和 RGB/255",
+  "sources": [
+    "https://docs.ultralytics.com/datasets/detect/coco128/",
+    "https://github.com/ultralytics/yolov5/tree/v7.0/data/images"
+  ],
+  "archive_digest": "61e5e3028863d8ffc3b81d6a514603954889f0edd5e4b44c4ce60b2da99aeb8e",
+  "images": [
+    {
+      "identifier": "bus",
+      "file": "images/bus.jpg",
+      "original_filename": "bus.jpg",
+      "source_address": "https://github.com/ultralytics/yolov5/blob/v7.0/data/images/bus.jpg",
+      "dataset": "YOLOv5 example images",
+      "source_file": "source/data/images/bus.jpg",
+      "width": 810,
+      "height": 1080,
+      "bytes": 487438,
+      "digest": "33b198a1d2839bb9ac4c65d61f9e852196793cae9a0781360859425f6022b69c",
+      "selection_reason": "公交车、街道人物，竖幅基准图"
+    },
+    {
+      "identifier": "football",
+      "file": "images/football.jpg",
+      "original_filename": "zidane.jpg",
+      "source_address": "https://github.com/ultralytics/yolov5/blob/v7.0/data/images/zidane.jpg",
+      "dataset": "YOLOv5 example images",
+      "source_file": "source/data/images/zidane.jpg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 168949,
+      "digest": "356dad2107bb0254e4e4a81bc1d9c7140043e88569d546e5b404b19bffa77d0a",
+      "selection_reason": "足球人物、领带，横幅人物基准图"
+    },
+    {
+      "identifier": "bicycle",
+      "file": "images/bicycle.jpg",
+      "original_filename": "000000000074.jpg",
+      "source_address": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+      "dataset": "COCO128 / COCO train2017",
+      "archive_member": "coco128/images/train2017/000000000074.jpg",
+      "source": {
+        "image_identifier": 74
+      },
+      "categories": [
+        0,
+        1,
+        16
+      ],
+      "width": 640,
+      "height": 426,
+      "bytes": 47165,
+      "digest": "99d864809a7355862032b54283bd4808971da5a2b976b20467203e6c192e755d",
+      "selection_reason": "人物、自行车和狗，多类别场景"
+    },
+    {
+      "identifier": "airport",
+      "file": "images/airport.jpg",
+      "original_filename": "000000000540.jpg",
+      "source_address": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+      "dataset": "COCO128 / COCO train2017",
+      "archive_member": "coco128/images/train2017/000000000540.jpg",
+      "source": {
+        "image_identifier": 540
+      },
+      "categories": [
+        2,
+        4,
+        5,
+        7,
+        9
+      ],
+      "width": 640,
+      "height": 425,
+      "bytes": 73559,
+      "digest": "32099f009fcb436bad1bd59b5d48b3e5620fa667a83db5a09879e158dd346103",
+      "selection_reason": "飞机、公交车、卡车、汽车和交通灯，多尺度交通场景"
+    },
+    {
+      "identifier": "kitchen",
+      "file": "images/kitchen.jpg",
+      "original_filename": "000000000138.jpg",
+      "source_address": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+      "dataset": "COCO128 / COCO train2017",
+      "archive_member": "coco128/images/train2017/000000000138.jpg",
+      "source": {
+        "image_identifier": 138
+      },
+      "categories": [
+        45,
+        58,
+        69,
+        71,
+        72,
+        74,
+        75
+      ],
+      "width": 640,
+      "height": 573,
+      "bytes": 73743,
+      "digest": "0255bce78addf8d82e9f5d434ad2a98fccd5542cbb041980ce7ad00054a3227e",
+      "selection_reason": "厨房电器、植物、容器，室内密集物体"
+    },
+    {
+      "identifier": "dining",
+      "file": "images/dining.jpg",
+      "original_filename": "000000000110.jpg",
+      "source_address": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+      "dataset": "COCO128 / COCO train2017",
+      "archive_member": "coco128/images/train2017/000000000110.jpg",
+      "source": {
+        "image_identifier": 110
+      },
+      "categories": [
+        0,
+        41,
+        42,
+        43,
+        53,
+        56,
+        60
+      ],
+      "width": 640,
+      "height": 480,
+      "bytes": 56509,
+      "digest": "39d967c7856965853e90b9283db4a6895a034eb17fe0c84581d17af4a59edcf2",
+      "selection_reason": "人物、餐桌、披萨和餐具，室内多人场景"
+    },
+    {
+      "identifier": "cat",
+      "file": "images/cat.jpg",
+      "original_filename": "000000000599.jpg",
+      "source_address": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+      "dataset": "COCO128 / COCO train2017",
+      "archive_member": "coco128/images/train2017/000000000599.jpg",
+      "source": {
+        "image_identifier": 599
+      },
+      "categories": [
+        15,
+        57,
+        58,
+        65
+      ],
+      "width": 640,
+      "height": 407,
+      "bytes": 57584,
+      "digest": "9d924b4353cca7295c149e3659866a18e78234f0dc701df119191152f4a31fec",
+      "selection_reason": "猫、沙发、植物和遥控器，室内动物场景"
+    },
+    {
+      "identifier": "elephants",
+      "file": "images/elephants.jpg",
+      "original_filename": "000000000263.jpg",
+      "source_address": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+      "dataset": "COCO128 / COCO train2017",
+      "archive_member": "coco128/images/train2017/000000000263.jpg",
+      "source": {
+        "image_identifier": 263
+      },
+      "categories": [
+        20
+      ],
+      "width": 591,
+      "height": 640,
+      "bytes": 55292,
+      "digest": "4abc27b830dedd072dab619c6b7f2467886f601e41b0cc8c2de888f57cf90d7b",
+      "selection_reason": "大象，室外动物场景"
+    },
+    {
+      "identifier": "interior",
+      "file": "images/interior.jpg",
+      "original_filename": "000000000384.jpg",
+      "source_address": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+      "dataset": "COCO128 / COCO train2017",
+      "archive_member": "coco128/images/train2017/000000000384.jpg",
+      "source": {
+        "image_identifier": 384
+      },
+      "categories": [
+        57,
+        63,
+        64,
+        65,
+        73,
+        74
+      ],
+      "width": 446,
+      "height": 640,
+      "bytes": 27793,
+      "digest": "dfbae064fadcaa79bd319410903bc92052349472115e2d515e0ecf3c944d1048",
+      "selection_reason": "沙发、笔记本电脑、鼠标、遥控器、书和时钟，室内物体"
+    },
+    {
+      "identifier": "snowboarding",
+      "file": "images/snowboarding.jpg",
+      "original_filename": "000000000201.jpg",
+      "source_address": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+      "dataset": "COCO128 / COCO train2017",
+      "archive_member": "coco128/images/train2017/000000000201.jpg",
+      "source": {
+        "image_identifier": 201
+      },
+      "categories": [
+        0,
+        31
+      ],
+      "width": 640,
+      "height": 428,
+      "bytes": 52369,
+      "digest": "4efc7ce561df432c2d3d9a60040f62b1b8389b36b401269bfc6802065dfcb9d8",
+      "selection_reason": "人物、滑雪板，户外运动场景"
+    }
+  ],
+  "schema_version": 1,
+  "document_type": "dataset",
+  "digest_algorithm": "sha256"
+}

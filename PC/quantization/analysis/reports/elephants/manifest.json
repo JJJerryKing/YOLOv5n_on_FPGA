@@ -1,0 +1,39 @@
+{
+  "mode": "FP32, eval, BN fused; no simulated quantization",
+  "checkpoint": "D:\\Users\\hjx91\\Project\\FPGA\\AX7020\\YOLOv5n\\PC\\quantization\\model.pt",
+  "checkpoint_digest": "4f180cf23ba0717ada0badd6c685026d73d48f184d00fc159c2641284b2ac0a3",
+  "images": [
+    "D:\\Users\\hjx91\\Project\\FPGA\\AX7020\\YOLOv5n\\PC\\quantization\\datasets\\evaluation\\images\\elephants.jpg"
+  ],
+  "input_shape": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "preprocessing": "BGR to RGB; letterbox 114; divide by 255",
+  "seed": 0,
+  "sampling": {
+    "limit": 32768,
+    "image_limit": 4096
+  },
+  "fraction_bits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "notes": [
+    "特征极值、均值、标准差及候选格式裁剪率为全量统计，绝对值分位数为抽样估计。",
+    "候选裁剪率按 round-to-nearest-even(x*2**F) 超出 [-128,127] 统计。",
+    "pre_silu 含融合偏置；残差 BUF output 为相加后值，branch_output 为主支 SiLU 后值。",
+    "不包含通道打包补零；此统计不是当前 INT8 RTL 的溢出实测或检测精度评估。"
+  ],
+  "schema_version": 1,
+  "document_type": "profile",
+  "digest_algorithm": "sha256"
+}

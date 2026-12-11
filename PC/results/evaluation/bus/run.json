@@ -1,0 +1,41 @@
+{
+  "image": "D:\\Users\\hjx91\\Project\\FPGA\\AX7020\\YOLOv5n\\PC\\quantization\\datasets\\evaluation\\images\\bus.jpg",
+  "configuration_digest": "6264c557b7c8ba2de2fed305a766a9eca7dcb45693d89c765b5c39031762ba86",
+  "input": {
+    "fraction_bits": 7
+  },
+  "original": {
+    "width": 810,
+    "height": 1080
+  },
+  "ratio": 0.5925925925925926,
+  "padding": {
+    "left": 80,
+    "top": 0
+  },
+  "input_bytes": 3276800,
+  "input_digest": "2e909a57a62cbc66e56590b1a4e012aec8c490ff25425ff281e0e03157c65084",
+  "board_address": "10.4.162.19",
+  "parameter_digest": "dc4d2e0a1210635b3934cd213ab247ab4d57dbb236ab5a8d763faccd50499460",
+  "timing": {
+    "hardware_microseconds": 66139590,
+    "total_seconds": 66.32160060000024
+  },
+  "outputs": [
+    {
+      "name": "fine.bin",
+      "bytes": 1638400
+    },
+    {
+      "name": "medium.bin",
+      "bytes": 409600
+    },
+    {
+      "name": "coarse.bin",
+      "bytes": 102400
+    }
+  ],
+  "schema_version": 1,
+  "document_type": "run",
+  "digest_algorithm": "sha256"
+}
